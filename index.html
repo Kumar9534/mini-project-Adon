@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DLF Projects | Adon Realty</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./script.js">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <style>
+      
+    </style>
+</head>
+<body>
+    <!--.............................................. Navbar................................... -->
+    <header class="navbar">
+  <img src="./Secondary Logo Purple@2x.png" class="logo" alt="Adon Realty Logo" />
+
+  <!-- Hamburger Icon -->
+  <div class="hamburger" id="hamburger">&#9776;</div>
+
+  <!-- Slide-in Mobile Menu -->
+  <div class="mobile-menu-overlay" id="mobileMenu">
+    <div class="mobile-menu">
+      <span class="close-btn" id="closeBtn">&times;</span>
+      <ul>
+        <li>Projects </li>
+        <li>Blog</li>
+        <li><b>Developers</b></li>
+        <li>Testimonial</li>
+        <li>About Us</li>
+        <li><button class="contact-btn">Contact Us</button></li>
+      </ul>
+    </div>
+
+    
+
+  </div>
+
+  <!-- Desktop Nav -->
+  <nav class="desktop-nav">
+    <ul>
+      <li>Projects <img src="../footer-image/iconamoon_arrow-up-2@2x.png" alt="" class="iconamoon" /></li>
+      <li>Blog</li>
+      <li style="font-weight: bold;">Developers</li>
+      <li>Testimonial</li>
+      <li>About Us</li>
+      <li><button class="contact-btn">Contact Us</button></li>
+    </ul>
+  </nav>
+</header>
+
+
+    <div class="navText">
+        <p style="margin-left:50px;">Home > Developers > Single developer details</p>
+        </div>
+        
+
+    <!-- ...................................................Explore projecte ..................................-->
+     
+     <section class="explor">
+      <div class="explore-container">
+    <!-- Left Side: DLF Logo -->
+   
+      
+        <h1 style=" padding:15px;font:poppins; font-weight:600px; font-style:semiBold; font-size:32px; line-height: 100%; color:rgba(0,0,0,1)">Explore Projects by DLF</h1>
+
+        <h4 style=" padding:15px;font:Montserrat; font-weight:500px; font-style:medium; font-size:24px; line-height:100%; color:rgba(0,0,0,1);">Discover premium real estate offerings tailored to your lifestyle needs</h4>
+        <h5 style=" padding:15px;font:Montserrat; font-weight: 500; font-style:medium;font-size:16px; line-height:100%; color:rgba(0,0,0,1);">DLF Limited is one of India's most prestigious and trusted real estate developers, with over seven decades of excellence. Known for creating iconic residential, commercial, and retail properties across the country, DLF has redefined urban living through thoughtful design, unmatched construction quality, and world-class amenities. With a legacy built on innovation and integrity, DLF continues to shape skylines and create vibrant communities that stand the test of time.</h5>
+         
+        
+        <div class="filters">
+            <select name="location" id="location">
+              <option value="">Location</option>
+              <option value="delhi">Delhi</option>
+              <option value="mumbai">Mumbai</option>
+              <option value="bangalore">Bangalore</option>
+              <option value="kolkata">Kolkata</option>
+            </select>
+
+            <!-- project Filter -->
+             <select name="Project" id="project">
+              <option value="">Project</option>
+              <option value="villa">Villa</option>
+              <option value="apartment">Apartment</option>
+              <option value="office">Office</option>
+              <option value="plot">Plot</option>
+             </select>
+
+             <!-- project Status -->
+              <select name="status" id="status" multiple-size="3">
+                <option value="">Status</option>
+                <option value="ready">Ready to Move</option>
+                <option value="under">Under</option>
+                <option value="new">New launch</option>
+              </select>
+
+              <!-- Budget Filter -->
+               <select name="budget" id="budget">
+                <option value="">Budget</option>
+                <option value="below50">Below 50 lakhs</option>
+                <option value="50t0100"> 50 lakhs - 1 cr</option>
+
+               </select>
+
+        </div>
+
+
+        <!-- <div class="custom-search">
+  <input type="text" placeholder="Search by City">
+  <button onclick="searchProjects()">Search</button>
+</div> -->
+
+<div class="custom-search">
+  <i class="fa-solid fa-magnifying-glass"></i>
+    <input type="text"   placeholder="Search by city, ROI, project name…">
+    <button id="search-button"  onclick="serchProjects()">Search</button>
+</div>
+        
+ </section>
+
+     <!--............................ Project Cards................................... -->
+     <section class="project-cards">
+  <div class="project-card">
+    <img src="./footer-image/DLF.png" alt="DLF Cyber City Tower">
+    <div class="card-content">
+      <h3>DLF Cyber City Tower</h3>
+      <p><strong>Location:</strong> Noida, Sector 62<br>
+        <strong> RERA:</strong> UPRERA12345 <br>
+      <span class="highlight">Status: Ongoing</span></p>
+      <p><strong>Expected ROI:</strong> 12%<br>
+      <strong>By Developer:</strong> DLF<br>
+      <strong>Variety:</strong> Multiplex / Commercial <br>
+      <strong>Size:</strong> 5000 sq.ft <br>
+      ₹ Price on Demand</p>
+      <button class="view-btn">View Details</button>
+    </div>
+  </div>
+
+  <!-- Repeat same block for each project -->
+  <div class="project-card">
+    <img src="./footer-image/M3M2.jpg" alt="M2M Corporate Heights">
+    <div class="card-content">
+      <h3>M3M Corporate Heights</h3>
+      <p><strong>Location:</strong> Sector 67, Gurugram<br>
+        <strong>RERA No:</strong> HRERAGGN20230911 <br>
+      <span class="highlight">Status: Ready to Move</span></p> 
+      <p><strong>Expected ROI:</strong> 10%<br>
+      <strong>By Developer:</strong> DLF<br>
+      <strong>Variety:</strong>  Commercial Office Tower <br>
+      <strong>Size:</strong> 7000 sq.ft <br>
+        ₹ Price on Demand </p>
+      <button class="view-btn">View Details</button>
+    </div>
+  </div>
+
+  <!-- Add more project-card blocks as needed -->
+   <div class="project-card">
+    <img src="./footer-image/M3M A.png" alt="M2M Corporate Heights">
+    <div class="card-content">
+      <h3>M3M Atrium</h3>
+      <p><strong>Location:</strong> Sector 140, Noida Expressway<br>
+        <strong>RERA No: </strong> UPRERA-2023-0567 <br>
+      <span class="highlight">Status: Pre-Launch</span></p>
+      <p><strong>Expected ROI:</strong> 12%<br>
+      <strong>By Developer:</strong> DLF<br>
+      <strong>Variety: </strong> High Street Retail <br>
+      <strong>Size:</strong> 4800 sq. ft. <br>
+      ₹ Price on Demand
+    </p>
+      <button class="view-btn">View Details</button>
+    </div>
+  </div>
+  <div class="project-card">
+    <img src="./footer-image/DLF L.png" alt="Lodha Group">
+    <div class="card-content">
+      <h3>DLF Limited</h3>
+      <p><strong>Location:</strong> Noida, Sector 63<br>
+        <strong>RERA No:</strong> UPRERA12356 <br>
+      <span class="highlight">Status: Ongoing</span></p>
+      <p><strong>Expected ROI:</strong> 18%<br>
+      <strong>By Developer:</strong> DLF<br>
+      <strong>Variety: </strong>Multiplex / Commercial <br>
+      <strong>Size:</strong>  9000 sq. ft. <br>
+        ₹ Price on Demand</p>
+      <button class="view-btn">View Details</button>
+    </div>
+  </div>
+  <div class="project-card">
+    <img src="./footer-image/LOHAR.jpg" alt="M2M Corporate Heights">
+    <div class="card-content">
+      <h3>Lodha Group</h3>
+      <p><strong>Location:</strong> Sector 23, Gurgaon<br>
+        <strong>RERA No: </strong>HRERAGGN20232911 <br>
+      <span class="highlight">Status: Ready to Move</span></p>
+      <p><strong>Expected ROI:</strong> 20%<br>
+      <strong>By Developer:</strong> DLF<br>
+      <strong>Variety: </strong> Commercial Office Tower <br>
+      <strong>Size:</strong> 10,000 sq. ft. <br>
+       ₹ Price on Demand  </p>
+      <button class="view-btn">View Details</button>
+    </div>
+  </div>
+  <div class="project-card">
+    <img src="./footer-image/NCC.png" alt="M2M Corporate Heights">
+    <div class="card-content">
+      <h3>NCC Limited</h3>
+      <p><strong>Location:</strong> Sector 23, Noida Expressway<br>
+        <strong>RERA No: </strong> UPRERA-2025-0567 <br>
+      <span class="highlight">Status: Pre-Launch</span></p>
+      <p><strong>Expected ROI:</strong> 23%<br>
+      <strong>By Developer:</strong> DLF<br>
+      <strong>Variety: </strong> High Street Retail <br>
+      <strong>Size:</strong> 4200 sq. ft. <br>
+       ₹ Price on Demand </p>
+      <button class="view-btn">View Details</button>
+    </div>
+  </div>
+
+</section>
+
+<!-- ...................................... project location................................... -->
+<section class="campus">
+    <h1 style="font:poppins; font-weight:700; font-style:bold;font-size:32px; line-height:100%; color:rgba(0,0,0,1); padding:10px;">Projects on prime location</h1>
+    <p style="font:Montserrat; font-weight:500; font-style:medium; font-size:16px; line-height:100%; color:rgba(0,0,0,1); padding:px;">Discover top-tier properties situated in the most sought-after locations.</p>
+    <div class="row" style="padding:50px;">
+        <div class="campus-col" >
+            <img src="./footer-image/Noida.jpg" width="100%">
+            <div class="layer">
+                <h3>
+                    Noida
+                </h3>
+            </div>
+        </div>
+        <div class="campus-col">
+            <img src="./footer-image/gurugram.png" width="100%">
+            <div class="layer">
+                <h3>
+                    Gurugram
+                </h3>
+            </div>
+        </div>
+        <div class="campus-col">
+            <img src="./footer-image/Delhi.png" width="100%">
+            <div class="layer">
+                <h3>
+                    Delhi
+                </h3>
+            </div>
+        </div>
+        <div class="campus-col">
+            <img src="./footer-image/pune.png" width="100%">
+            <div class="layer">
+                <h3>
+                    Pune
+                </h3>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!--.............................................................. Contact form..................................... -->
+<section class="contact-section">
+    <h2 style="font:poppins; font-weight:700; font-style:bold; font-size:32px; line-height:100%;color:rgba(0,0,0,1);">Still Have a Question?</h2>
+    <p style="font:Montserrat; font-weight:500; font-style:medium; font-size:16px; color:rgba(0,0,0,1);">Have questions or ready to take the next step? Whether you're looking to buy, rent, or invest,our team is here to guide you every step of the way.</p>
+    
+    <div class="contact-form">
+      <form id="contactForm">
+        <div class="form-row">
+          <div class="form-group">
+            <input type="text" placeholder="Fist Name" required>
+          </div>
+          <div class="form-group">
+            <input type="text" placeholder="Last Name" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <input type="text" placeholder="Email" required>
+          </div>
+          <div class="form-group">
+            <input type="text" placeholder="Phone" required>
+          </div>
+        </div>
+        
+        <div class="form-row">
+          <div class="form-group" style="width:100%;">
+            <textarea name="text" id="" placeholder="What Can we help you?"></textarea>
+          </div>
+        </div>
+
+        <div class="form-submit">
+          <button type="submit">Book a Call</button>
+        </div>
+      </form>
+    </div>
+
+</section>
+
+
+<!-- ....................................................................... Footer section -->
+<footer class="footer">
+  <div class="footer-overlay">
+    <!-- ............... Logo and Contact -->
+    <div class="footer-row">
+
+      <div class="footer-logo">
+        <img src="./footer-image/Secondary Logo Purple.png" alt="Adon Realty Logo">
+      </div>
+
+      <div class="footer-contact">
+        <div class="contact-row">
+          <div class="email-box">
+            <p style="font:poppins; font-weight:600; font-style:SemiBold; font-size:16px; line-height:100%; color:rgba(205,185,135,1);"><strong>EMAIL ADDRESS</strong><br>
+            <p>connect@xyz.in</p></p>
+          </div>
+          <div class="phone-box">
+            <p style="font:poppins; font-weight:600; font-style:SemiBold; font-size:16px; line-height:100%; color:rgba(205,185,135,1);" ><strong>PHONE NUMBER</strong><br>
+               <p>+91 9876543210</p></p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <hr>
+
+    <!-- Second row: Cities and Developers -->
+    <div  class="footer-row cities-developers">
+      <div class="cities">
+        <h4 style="font:poppins; font:poppins;font-style:SemiBold; font-size:16px; line-height:100%; color: rgba(205,185,135,1)">CITIES</h4>
+        <p>Noida &nbsp; Delhi &nbsp; Gurugram &nbsp; Pune &nbsp; Hyderabad</p>
+      </div>
+      <div class="developers">
+        <h4 style="font:poppins; font-weight:600; font-style:SemiBold; font-size:16px; line-height:100%; color:rgba(205,185,135,1);">DEVELOPER WE WORK WITH</h4>
+        <p>DLF &nbsp; Prime &nbsp; Space &nbsp; Godrej &nbsp; Arena &nbsp; 2A Company &nbsp; Aura &nbsp; Wave &nbsp; M3M</p>
+      </div>
+    </div>
+
+    <hr>
+    <!-- ...........................Third row......................... -->
+     <div class="footer-row middle-section">
+      <div class="trust-box">
+        <h4 style=" font:poppins; font-weight:600; font-style:SemiBold; font-size:19.72px; line-height:100%; color:rgba(205,185,135,1)">Certification & Trust Badgest</h4>
+        <ul>
+          <li>RERA Approved</li>
+          <li> 100% Verified Properties</li>
+          <li>Trusted by 1000+ Investors</li>
+          <li>SSL Secure Websie Icon</li>
+          <li>ISO Certicication Badge(if applicable)</li>
+        </ul>
+
+        <h4 style=" font:poppins; font-weight:600; font-style:SemiBold; font-size:19.72px; line-height:100%; color:rgba(205,185,135,1)">CORPORATE OFFICE</h3>
+        <P>D-27,Sector 2,Noida, Uttar Pradesh-201301</P>
+      </div>
+
+      <div style="margin-top:14px;"  class="subscribe-box">
+        <h5>Your e-mail address </h5> <br>
+        <form style="padding-bottom:10px;" action="">
+          <input style="border-radius:20px; width:175px; height:36px; gap:5.55px; color:rgba(255,255,255,0.6)"   type="email" placeholder="name@email.com"> 
+          <button style="border-radius:20px; height:36px; width:100px; flex-flow:horizontal; background-color:rgba(85,4,19,1)" type="submit">Subscribe</button>  
+          
+        </form>
+        <div class="privacy-check"> 
+            <input  type="checkbox" id="privacy"> 
+            <label for="privacy">By subscribing I accept the Privacy Policy.</label>
+          </div>
+        <!-- <div class="checkbox" id="privacy">
+            <input style="" type="checkbox"/>By subscribing I accept the privacy policy.
+
+          
+          </div> -->
+      </div>
+
+
+      <div class="links-box">
+        <div class="quick-links">
+          <h4 style=" font:poppins; font-weight:600; font-style:SemiBold; font-size:19.72px; line-height:100%; color:rgba(205,185,135,1)">Quick Links</h4>
+          <p >About Us<br>News & PR<br>Events<br>Projects<br>Developers<br>Blog<br>Careers<br>Awards<br>Service</p>
+        </div>
+      </div>
+
+      <div style="margin-top:14px;" class="investor">
+         <div class="investor-info">
+          <h4 style=" font:poppins; font-weight:600; font-style:SemiBold; font-size:19.72px; line-height:100%; color:rgba(205,185,135,1)">Investor Information</h4> <br>
+          <p>Why Invest With Us<br>Verified Properties<br>FAQs for Investors</p>
+        </div>
+      </div>
+
+      <div style="margin-top:14px;" class="legal">
+        <div class="legal-info">
+          <h4 style=" font:poppins; font-weight:600; font-style:SemiBold; font-size:19.72px; line-height:100%; color:rgba(205,185,135,1)">Leagal & Compliance</h4> <br>
+          <p>Terms & Conditions<br>Privacy Policy<br>Disclaimer<br>RERA Disclosures<br>Anti-Fraud Notice<br>Cookie Policy</p>
+        </div>
+      </div>
+     </div>
+     <hr>
+<!-- ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Bottom,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,, -->
+     <div style=" text-align:center; margin-top:30px;" class="footer-row bottom-row">
+      <p>© 2025 XYZ Real Estate Investment Platform. All Rights Reserved.</p>
+      <div class="social-icons">
+        <span>Follow us.</span> <br>
+        
+        <img src="./footer-image/linkdin.png" alt="LinkedIn">
+        <img src="./footer-image/fb.png" alt="Facebook">
+        <img src="./footer-image/insta.png" alt="Instagram">
+        <img src="./footer-image/youtub.png" alt="YouTube">
+      </div>
+    </div>
+
+
+  </div>
+</footer>
+
+<script>
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  const closeBtn = document.getElementById('closeBtn');
+
+  hamburger.addEventListener('click', () => {
+    mobileMenu.style.display = 'block';
+  });
+
+  closeBtn.addEventListener('click', () => {
+    mobileMenu.style.display = 'none';
+  });
+
+  // Close menu when clicking outside the menu box
+  window.addEventListener('click', (e) => {
+    if (e.target === mobileMenu) {
+      mobileMenu.style.display = 'none';
+    }
+  });
+</script>
+
+
+</body>
+</html>
